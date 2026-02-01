@@ -72,8 +72,9 @@ export default function Contact() {
                   <h3 className="font-bold mb-1">WhatsApp Support</h3>
                   <p className="text-slate-500 text-sm mb-2">Instant chat support</p>
                   <a 
-                    href="https://wa.me/911234567890" 
+                    href="https://wa.me/917459836736" 
                     target="_blank" 
+                    rel="noopener noreferrer"
                     className="inline-flex items-center text-green-600 hover:text-green-700 font-bold"
                   >
                     Chat Now

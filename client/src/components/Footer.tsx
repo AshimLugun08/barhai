@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { Facebook, Instagram, Twitter, MessageCircle } from "lucide-react";
+import { Facebook, Instagram, Twitter, MessageCircle, Linkedin } from "lucide-react";
 import logo from "@assets/trbg_1769949059326.png";
 
 export function Footer() {
@@ -45,16 +45,19 @@ export function Footer() {
             <h3 className="font-display font-bold text-lg mb-4 text-primary">Connect</h3>
             <p className="text-slate-400 text-sm mb-4">support@bargahi.com</p>
             <div className="flex gap-4">
-              <a href="#" className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-white transition-all">
+              <a href="https://www.facebook.com/bargahipass" target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-white transition-all">
                 <Facebook className="h-5 w-5" />
               </a>
-              <a href="#" className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-white transition-all">
+              <a href="https://www.instagram.com/bargahipass" target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-white transition-all">
                 <Instagram className="h-5 w-5" />
               </a>
-              <a href="#" className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-white transition-all">
+              <a href="https://x.com/Bargahipass" target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-white transition-all">
                 <Twitter className="h-5 w-5" />
               </a>
-              <a href="https://wa.me/1234567890" className="bg-white/10 p-2 rounded-full hover:bg-green-500 hover:text-white transition-all">
+              <a href="https://www.linkedin.com/company/bargahipass" target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-white transition-all">
+                <Linkedin className="h-5 w-5" />
+              </a>
+              <a href="https://wa.me/917459836736" target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-green-500 hover:text-white transition-all">
                 <MessageCircle className="h-5 w-5" />
               </a>
             </div>
