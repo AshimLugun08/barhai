@@ -63,7 +63,7 @@ export function Header() {
           ) : (
             <Link href="/login">
               <Button className="font-semibold shadow-lg shadow-primary/20">
-                Login / Register
+                Login
               </Button>
             </Link>
           )}
@@ -113,7 +113,7 @@ export function Header() {
                     </div>
                   ) : (
                     <Link href="/login" onClick={() => setIsOpen(false)}>
-                      <Button className="w-full">Login / Register</Button>
+                      <Button className="w-full">Login</Button>
                     </Link>
                   )}
                 </div>
