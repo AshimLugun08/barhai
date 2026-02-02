@@ -7,28 +7,28 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative overflow-hidden pt-16 pb-32 lg:pt-32 bg-slate-50">
+      <section className="relative overflow-hidden pt-12 pb-24 lg:pt-32 lg:pb-32 bg-slate-50">
         <div className="absolute top-0 right-0 -z-10 w-full h-full opacity-10">
           <div className="absolute top-10 right-10 w-64 h-64 rounded-full bg-primary blur-3xl" />
           <div className="absolute bottom-10 left-10 w-64 h-64 rounded-full bg-accent blur-3xl" />
         </div>
         
-        <div className="container px-4 md:px-6">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="container px-4">
+          <div className="grid lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="flex flex-col gap-6"
+              className="flex flex-col gap-6 text-center lg:text-left items-center lg:items-start"
             >
               <div className="inline-flex items-center rounded-full border px-3 py-1 text-sm font-medium bg-white text-primary shadow-sm w-fit">
                 <span className="flex h-2 w-2 rounded-full bg-primary mr-2" />
                 Trusted Student Travel Partner
               </div>
-              <h1 className="text-4xl md:text-6xl font-display font-bold tracking-tight text-slate-900 leading-[1.1]">
+              <h1 className="text-4xl md:text-6xl font-display font-bold tracking-tight text-slate-900 leading-[1.2] lg:leading-[1.1] text-balance">
                 Smart Travel for <span className="text-primary">Smart Students</span>
               </h1>
-              <p className="text-lg text-slate-600 max-w-lg leading-relaxed">
+              <p className="text-lg text-slate-600 max-w-lg leading-relaxed text-balance">
                 Join thousands of students saving money and time with Bargahi. 
                 Get your digital pass today and travel hassle-free.
               </p>
@@ -90,9 +90,9 @@ export default function Home() {
       {/* Highlights Section */}
       <section className="py-24 bg-white">
         <div className="container px-4 md:px-6">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl font-display font-bold mb-4">Why Choose Bargahi?</h2>
-            <p className="text-slate-600">We bridge the gap between students and bus operators with transparency and technology.</p>
+          <div className="text-center max-w-2xl mx-auto mb-16 px-4">
+            <h2 className="text-3xl font-display font-bold mb-4 text-balance">Why Choose Bargahi?</h2>
+            <p className="text-slate-600 text-balance">We bridge the gap between students and bus operators with transparency and technology.</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">

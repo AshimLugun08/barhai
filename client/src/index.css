@@ -56,13 +56,13 @@
 
 @layer base {
   body {
-    @apply bg-background text-foreground antialiased selection:bg-primary/20;
+    @apply bg-background text-foreground antialiased selection:bg-primary/20 overflow-x-hidden;
     font-family: var(--font-body);
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
-    @apply font-bold tracking-tight text-slate-900 dark:text-slate-100;
+    @apply font-bold tracking-tight text-slate-900 dark:text-slate-100 text-balance;
   }
 }
 
