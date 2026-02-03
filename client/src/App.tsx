@@ -11,6 +11,7 @@ import BusOwners from "@/pages/BusOwners";
 import Login from "@/pages/Login";
 import Contact from "@/pages/Contact";
 import About from "@/pages/About";
+import FAQ from "@/pages/FAQ";
 import BusOwnerPortal from "@/pages/BusOwnerPortal";
 import AdminPortal from "@/pages/AdminPortal";
 import NotFound from "@/pages/not-found";
@@ -27,6 +28,7 @@ function Router() {
           <Route path="/login" component={Login} />
           <Route path="/contact" component={Contact} />
           <Route path="/about" component={About} />
+          <Route path="/faq" component={FAQ} />
           
           {/* Protected Routes - Authentication checks handled inside components */}
           <Route path="/portal" component={BusOwnerPortal} />

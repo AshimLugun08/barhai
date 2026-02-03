@@ -1,0 +1,31 @@
+General FAQs
+Q1. Bargahi क्या है और यह कैसे काम करता है?
+A1. Bargahi एक डिजिटल प्लेटफ़ॉर्म है जो छात्रों को concessional travel pass देता है। Student QR pass generate करता है, conductor उसे scan करता है और fare settlement escrow system से owner तक weekly पहुँचता है।
+Q2. Settlement process कितना transparent है?
+A2. Settlement escrow gateway से होता है। Owner को 90% payout मिलता है और Bargahi 10% commission लेता है। हर transaction का record portal में दिखता है।
+Q3. Escrow payment gateway क्यों use किया जाता है?
+A3. Escrow gateway trust और compliance के लिए होता है। इससे पैसा सीधे owner के verified bank account में weekly जाता है और fraud risk कम होता है।
+Q4. Bargahi किन शहरों में available है?
+A4. Pilot rollout Satna, Nagod और आसपास के routes पर है। Expansion district‑wise होगा।
+Student FAQs
+Q1. Student pass कैसे लेना है?
+A1. Student को Bargahi app download करना है, mobile number से WhatsApp OTP verify करना है और फिर QR pass generate होगा।
+Q2. Pass की validity कितनी होती है?
+A2. Pass 3 महीने के लिए valid होता है। Renewal option app में available है।
+Q3. अगर QR scan fail हो जाए तो क्या करना है?
+A3. Student को तुरंत conductor को दिखाना है और Bargahi support पर WhatsApp message भेजना है। Duplicate QR या technical issue resolve किया जाएगा।
+Q4. Concession percentage कितना है?
+ A4. Student को 50% concession मिलता है। बाकी 50% owner को Bargahi settlement से मिलता है।
+Q5. Refund policy क्या है?
+A5. अगर student pass activate नहीं कर पाया या technical issue हुआ तो Bargahi support से refund request raise कर सकता है।
+Bus Owner FAQs
+Q1. Settlement कब और कैसे होता है?
+A1. Settlement weekly होता है। Escrow gateway से auto payout owner के verified bank account में जाता है।
+Q2. Commission percentage कितना है?
+A2. Owner को 90% payout मिलता है और Bargahi 10% commission लेता है।
+Q3. Profile verification के बाद details edit क्यों नहीं कर सकते?
+A3. Verified profile fraud prevention और compliance के लिए lock हो जाती है। अगर correction चाहिए तो support ticket raise करना होगा।
+Q4. अगर bank details गलत हों तो correction कैसे होगा?
+ A4. Owner support ticket raise करेगा। Admin panel से correction approve होगा और फिर escrow gateway update होगा।
+Q5. Permit expiry alert कैसे मिलेगा?
+A5. Portal में notification आएगा और WhatsApp alert भी भेजा जाएगा ताकि owner समय पर permit renew कर सके।
