@@ -10,7 +10,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <img src={logo} alt="Bargahi" className="h-10 w-auto bg-white rounded p-1" />
+              <img src={logo} alt="Bargahi" className="h-14 w-auto bg-white rounded p-1" />
               <span className="font-display text-2xl font-bold">Bargahi</span>
             </div>
             <p className="text-slate-400 text-sm max-w-xs">
