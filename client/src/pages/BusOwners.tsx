@@ -43,7 +43,7 @@ export default function BusOwners() {
       <section className="bg-slate-900 text-white py-20">
         <div className="container px-4 md:px-6 text-center">
           <h1 className="text-4xl md:text-5xl font-display font-bold mb-6">
-            Grow Your Business with <span className="text-primary">Bargahi</span>
+            Grow Your Business with <span className="text-primary">Bargahi Partner</span>
           </h1>
           <p className="text-xl text-slate-300 max-w-2xl mx-auto mb-8">
             Join the network of trusted bus operators. Guaranteed payments, more students, zero hassle.
