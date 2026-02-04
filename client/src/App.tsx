@@ -12,6 +12,7 @@ import Login from "@/pages/Login";
 import Contact from "@/pages/Contact";
 import About from "@/pages/About";
 import FAQ from "@/pages/FAQ";
+import Terms from "@/pages/Terms";
 import BusOwnerPortal from "@/pages/BusOwnerPortal";
 import AdminPortal from "@/pages/AdminPortal";
 import NotFound from "@/pages/not-found";
@@ -29,6 +30,7 @@ function Router() {
           <Route path="/contact" component={Contact} />
           <Route path="/about" component={About} />
           <Route path="/faq" component={FAQ} />
+          <Route path="/terms" component={Terms} />
           
           {/* Protected Routes - Authentication checks handled inside components */}
           <Route path="/portal" component={BusOwnerPortal} />
