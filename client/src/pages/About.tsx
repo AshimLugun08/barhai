@@ -3,12 +3,13 @@ import { motion } from "framer-motion";
 export default function About() {
   return (
     <div className="min-h-screen bg-white">
-      <div className="bg-slate-900 text-white py-24">
-        <div className="container px-4 md:px-6">
+      <div className="bg-slate-900 text-white py-24 relative overflow-hidden">
+        <div className="absolute inset-0 bg-primary/10 pointer-events-none" />
+        <div className="container px-4 md:px-6 relative z-10">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-6xl font-display font-bold mb-6"
+            className="text-4xl md:text-6xl font-display font-bold mb-6 text-white"
           >
             Our Mission
           </motion.h1>

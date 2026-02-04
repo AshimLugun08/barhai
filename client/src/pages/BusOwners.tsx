@@ -40,10 +40,11 @@ export default function BusOwners() {
   return (
     <div className="min-h-screen bg-slate-50">
       {/* Hero */}
-      <section className="bg-slate-900 text-white py-20">
-        <div className="container px-4 md:px-6 text-center">
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-6">
-            Grow Your Business with <span className="text-primary">Bargahi Partner</span>
+      <section className="bg-slate-900 text-white py-20 relative overflow-hidden">
+        <div className="absolute inset-0 bg-primary/10 pointer-events-none" />
+        <div className="container px-4 md:px-6 text-center relative z-10">
+          <h1 className="text-4xl md:text-5xl font-display font-bold mb-6 text-white">
+            Grow Your Business with <span className="text-primary-foreground bg-primary px-2 rounded">Bargahi Partner</span>
           </h1>
           <p className="text-xl text-slate-300 max-w-2xl mx-auto mb-8">
             Join the network of trusted bus operators. Guaranteed payments, more students, zero hassle.
