@@ -1,0 +1,69 @@
+Privacy Policy – Bargahi QR Pass App
+ 
+Effective Date: [DD/MM/YYYY] 
+Last Updated: [DD/MM/YYYY]
+🔐 1. Introduction
+Bargahi QR Pass App (“we”, “our”, “us”) is committed to protecting the privacy of students, bus operators, and all users of our platform. This policy outlines how we collect, use, store, and protect your personal information in compliance with applicable Indian laws and global data protection standards.
+ 
+📥 2. Information We Collect
+ 
+We may collect the following types of data:
+ 
+- Personal Details: Name, mobile number, college name, student ID 
+- Travel Data: QR code, route, scan history, bus number 
+- Biometric Data: Face photo (for verification only) 
+- Device Data: Device ID, app usage logs 
+- Financial Data: UPI ID, payment history (for subscription and recharge)
+ 
+🎯 3. Purpose of Data Collection
+ 
+We collect and process your data to:
+ 
+- Generate and validate QR travel passes 
+- Verify identity using face scan or photo 
+- Track travel history and subscription status 
+- Enable secure payments and renewals 
+- Prevent fraud, misuse, and unauthorized travel 
+- Improve app performance and user experience
+ 
+🔒 4. Data Protection & Security
+ 
+We use industry-standard encryption, secure servers, and access controls to protect your data. All biometric and financial data is stored in encrypted format and is accessible only to authorized personnel.
+ 
+🚫 5. Data Sharing & Disclosure
+ 
+We do not sell, rent, or share your personal data with advertisers or third-party marketers. Data may be shared only with:
+ 
+- Verified bus operators (for travel validation) 
+- Government authorities (if legally required) 
+- Payment gateways (for secure transactions)
+ 
+🧑‍⚖ 6. Your Rights
+ 
+As a user, you have the right to:
+ 
+- Access your personal data 
+- Request correction or deletion 
+- Withdraw consent for face verification 
+- Raise concerns or complaints regarding data usage
+ 
+To exercise these rights, contact us at: support@bargahi.com
+ 
+📱 7. Third-Party Services
+ 
+Our app may integrate with services like Google Play, Firebase, Razorpay, or UPI gateways. These services have their own privacy policies, which we encourage you to review.
+ 
+📄 8. Consent & Age Requirement
+ 
+By using the Bargahi QR Pass App, you consent to the collection and use of your data as described in this policy. Users must be 13 years or older to use the app. For minors, parental consent may be required.
+ 
+🔁 9. Policy Updates
+We may update this policy from time to time. All changes will be notified via app alerts or email. Continued use of the app after updates implies acceptance of the revised policy.
+ 
+📞 10. Contact Us
+ 
+For any questions, feedback, or concerns: 
+Bargahi Services Pvt Ltd 
+Email:support@bargahi.com
+Phone: +91-XXXXXXXXXX 
+Website: www.bargahi.com
