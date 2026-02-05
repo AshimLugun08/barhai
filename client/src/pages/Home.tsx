@@ -87,6 +87,26 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Stats Section */}
+      <section className="py-12 bg-white border-y">
+        <div className="container px-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+            <div className="text-center p-6 rounded-2xl bg-primary/5 border border-primary/10">
+              <div className="text-4xl font-bold text-primary mb-2">5,000+</div>
+              <div className="text-slate-600 font-medium">Active Students</div>
+            </div>
+            <div className="text-center p-6 rounded-2xl bg-primary/5 border border-primary/10">
+              <div className="text-4xl font-bold text-primary mb-2">150+</div>
+              <div className="text-slate-600 font-medium">Bus Owners</div>
+            </div>
+            <div className="text-center p-6 rounded-2xl bg-primary/5 border border-primary/10">
+              <div className="text-4xl font-bold text-primary mb-2">300+</div>
+              <div className="text-slate-600 font-medium">Verified Buses</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Highlights Section */}
       <section className="py-24 bg-white">
         <div className="container px-4 md:px-6">
