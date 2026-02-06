@@ -63,8 +63,40 @@ export default function StudentSection() {
       {/* Pricing */}
       <section className="py-16 bg-white">
         <div className="container px-4 md:px-6">
-          <div className="max-w-md mx-auto">
-            <Card className="border-2 border-primary shadow-2xl overflow-hidden relative">
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            {/* Monthly Pass */}
+            <Card className="border shadow-lg overflow-hidden relative">
+              <CardContent className="p-8 text-center">
+                <h3 className="text-2xl font-bold mb-2">Monthly Pass</h3>
+                <div className="text-5xl font-display font-bold text-slate-900 mb-2">
+                  ₹50<span className="text-lg text-slate-500 font-normal">/mo</span>
+                </div>
+                <p className="text-slate-500 mb-8">Perfect for trial</p>
+
+                <ul className="space-y-4 text-left mb-8">
+                  {[
+                    "50% Discount on all rides",
+                    "Valid on all Bargahi partner buses",
+                    "24/7 Support",
+                    "Cashless payments"
+                  ].map((item, i) => (
+                    <li key={i} className="flex items-center gap-3">
+                      <div className="w-5 h-5 rounded-full bg-green-100 text-green-600 flex items-center justify-center flex-shrink-0">
+                        <Check className="w-3 h-3" />
+                      </div>
+                      <span className="text-slate-700">{item}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <Button variant="outline" className="w-full h-12 text-lg font-bold border-2">
+                  Download App to Buy
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Quarterly Pass */}
+            <Card className="border-2 border-primary shadow-2xl overflow-hidden relative scale-105 z-10">
               <div className="bg-primary text-white py-4 text-center font-bold tracking-widest uppercase text-sm">
                 Most Popular
               </div>
