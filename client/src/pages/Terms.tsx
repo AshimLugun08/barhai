@@ -79,10 +79,11 @@ export default function Terms() {
       ]
     },
     {
-      title: "Legal Compliance",
+      title: "10. Legal Compliance",
       content: [
         "Bargahi complies with local transport authority rules and SEBI escrow regulations.",
         "All legal disputes fall under the jurisdiction of Satna, Madhya Pradesh, India.",
+        "Office Address: Satna, Madhya Pradesh, India",
         "GST and other tax compliance remain the responsibility of bus owners."
       ]
     },
@@ -98,16 +99,17 @@ export default function Terms() {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <div className="bg-slate-900 text-white py-20">
-        <div className="container px-4 md:px-6">
+      <div className="bg-slate-900 text-white py-20 relative overflow-hidden">
+        <div className="absolute inset-0 bg-primary/10 pointer-events-none" />
+        <div className="container px-4 md:px-6 relative z-10">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-5xl font-display font-bold mb-4"
+            className="text-4xl md:text-5xl font-display font-bold mb-4 text-white"
           >
             Terms & Conditions
           </motion.h1>
-          <p className="text-slate-400">Last updated: February 04, 2026</p>
+          <p className="text-slate-300">Last updated: February 04, 2026</p>
         </div>
       </div>
 

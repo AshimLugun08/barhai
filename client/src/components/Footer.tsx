@@ -43,7 +43,8 @@ export function Footer() {
           {/* Contact */}
           <div>
             <h3 className="font-display font-bold text-lg mb-4 text-primary">Connect</h3>
-            <p className="text-slate-400 text-sm mb-4">support@bargahi.com</p>
+            <p className="text-slate-400 text-sm mb-2">support@bargahi.com</p>
+            <p className="text-slate-400 text-xs mb-4">Satna, Madhya Pradesh, India</p>
             <div className="flex gap-4">
               <a href="https://www.facebook.com/bargahipass" target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-white transition-all">
                 <Facebook className="h-5 w-5" />
