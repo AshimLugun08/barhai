@@ -21,9 +21,9 @@ export default function Home() {
               transition={{ duration: 0.5 }}
               className="flex flex-col gap-6 text-center lg:text-left items-center lg:items-start"
             >
-              <div className="inline-flex items-center rounded-full border px-3 py-1 text-sm font-medium bg-white text-primary shadow-sm w-fit">
+              <div className="inline-flex items-center rounded-full border px-3 py-1 text-sm font-medium bg-primary/10 text-primary shadow-sm w-fit animate-pulse">
                 <span className="flex h-2 w-2 rounded-full bg-primary mr-2" />
-                Trusted Student Travel Partner
+                Launching Soon in Satna!
               </div>
               <h1 className="text-4xl md:text-6xl font-display font-bold tracking-tight text-slate-900 leading-[1.2] lg:leading-[1.1] text-balance">
                 Smart Travel for <span className="text-primary">Smart Students</span>
