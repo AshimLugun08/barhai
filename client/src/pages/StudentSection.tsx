@@ -65,7 +65,10 @@ export default function StudentSection() {
         <div className="container px-4 md:px-6">
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* Monthly Pass */}
-            <Card className="border shadow-lg overflow-hidden relative">
+            <Card className="border-2 border-primary shadow-2xl overflow-hidden relative scale-105 z-10">
+              <div className="bg-primary text-white py-4 text-center font-bold tracking-widest uppercase text-sm">
+                Introductory Offer
+              </div>
               <CardContent className="p-8 text-center">
                 <h3 className="text-2xl font-bold mb-2">Monthly Pass</h3>
                 <div className="text-5xl font-display font-bold text-slate-900 mb-2">
@@ -89,9 +92,17 @@ export default function StudentSection() {
                   ))}
                 </ul>
 
-                <Button variant="outline" className="w-full h-12 text-lg font-bold border-2">
+                <Button className="w-full h-12 text-lg font-bold shadow-lg shadow-primary/20 bg-primary hover:bg-primary/90">
                   Download App to Buy
                 </Button>
+
+                <div className="mt-4 flex justify-center">
+                  <img 
+                    src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" 
+                    alt="Get it on Google Play" 
+                    className="h-10 cursor-pointer hover:opacity-80 transition-opacity"
+                  />
+                </div>
               </CardContent>
             </Card>
 
