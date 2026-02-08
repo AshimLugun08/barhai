@@ -45,9 +45,9 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-slate-50 p-4">
-      <div className="w-full max-w-md">
-        <div className="text-center mb-8">
+    <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center bg-slate-50 p-4">
+      <div className="w-full max-w-md py-4">
+        <div className="text-center mb-6">
           <h1 className="font-display font-bold text-3xl text-primary mb-2">Welcome Back</h1>
           <p className="text-slate-600">Login to access your dashboard</p>
         </div>

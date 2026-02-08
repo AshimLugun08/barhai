@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative overflow-hidden pt-12 pb-24 lg:pt-32 lg:pb-32 bg-slate-50">
+      <section className="relative overflow-hidden pt-8 pb-16 lg:pt-16 lg:pb-16 bg-slate-50">
         <div className="absolute top-0 right-0 -z-10 w-full h-full opacity-10">
           <div className="absolute top-10 right-10 w-64 h-64 rounded-full bg-primary blur-3xl" />
           <div className="absolute bottom-10 left-10 w-64 h-64 rounded-full bg-accent blur-3xl" />
@@ -108,7 +108,7 @@ export default function Home() {
       </section>
 
       {/* Highlights Section */}
-      <section className="py-24 bg-white">
+      <section className="py-16 bg-white">
         <div className="container px-4 md:px-6">
           <div className="text-center max-w-2xl mx-auto mb-16 px-4">
             <h2 className="text-3xl font-display font-bold mb-4 text-balance">Why Choose Bargahi?</h2>
@@ -144,7 +144,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-16 bg-primary text-white overflow-hidden relative">
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
         <div className="container px-4 md:px-6 relative z-10 text-center">
           <h2 className="text-3xl md:text-5xl font-display font-bold mb-6">Ready to transform your commute?</h2>
