@@ -17,10 +17,12 @@ import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import BusOwnerPortal from "@/pages/BusOwnerPortal";
 import AdminPortal from "@/pages/AdminPortal";
 import NotFound from "@/pages/not-found";
+import ScrollToTop from "@/components/ScrollToTop";
 
 function Router() {
   return (
     <div className="flex flex-col min-h-screen">
+      <ScrollToTop />
       <Header />
       <main className="flex-grow">
         <Switch>
