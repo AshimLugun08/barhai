@@ -95,72 +95,20 @@ export default function BusOwners() {
             </div>
           </div>
 
-          <div id="register-form">
-            <Card className="shadow-2xl border-t-4 border-t-primary">
+          <div id="register-form" className="w-full">
+            <Card className="shadow-2xl border-t-4 border-t-primary overflow-hidden">
               <CardHeader>
                 <CardTitle className="text-2xl font-bold text-center">Bus Malik Portal Signup</CardTitle>
-                <p className="text-center text-slate-500">Fill in the details to register your vehicle</p>
+                <p className="text-center text-slate-500">Register through our official form</p>
               </CardHeader>
-              <CardContent>
-                <Form {...form}>
-                  <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
-                    <FormField
-                      control={form.control}
-                      name="ownerName"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>Owner Name</FormLabel>
-                          <FormControl>
-                            <Input placeholder="Enter your full name" {...field} />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-                    <FormField
-                      control={form.control}
-                      name="mobileNumber"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>Mobile Number</FormLabel>
-                          <FormControl>
-                            <Input placeholder="10-digit mobile number" {...field} />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-                    <FormField
-                      control={form.control}
-                      name="busNumber"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>Bus Number</FormLabel>
-                          <FormControl>
-                            <Input placeholder="e.g. DL 01 AB 1234" {...field} />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-                    <FormField
-                      control={form.control}
-                      name="routeInfo"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>Route Information</FormLabel>
-                          <FormControl>
-                            <Textarea placeholder="Describe your usual route (Start to End)" {...field} />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-                    <Button type="submit" className="w-full bg-primary hover:bg-primary/90" size="lg" disabled={isPending}>
-                      {isPending ? "Submitting..." : "Submit Registration"}
-                    </Button>
-                  </form>
-                </Form>
+              <CardContent className="p-0">
+                <iframe 
+                  src="https://www.figma.com/make/xD9aJ5IZXITKiAXEh6syCu/Signup-Form-UI-Design?t=nA7rOKgAlYke7x82-1" 
+                  width="100%" 
+                  height="600" 
+                  style={{ border: "none" }}
+                  title="Signup Form"
+                />
               </CardContent>
             </Card>
           </div>
