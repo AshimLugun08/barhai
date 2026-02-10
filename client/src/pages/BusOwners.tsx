@@ -44,15 +44,23 @@ export default function BusOwners() {
         <div className="absolute inset-0 bg-primary/10 pointer-events-none" />
         <div className="container px-4 md:px-6 text-center relative z-10">
           <h1 className="text-4xl md:text-5xl font-display font-bold mb-6 text-white">
-            Grow Your Business with <span className="text-primary-foreground bg-primary px-2 rounded">Bargahi Partner</span>
+            Grow Your Business with{" "}
+            <span className="text-primary-foreground bg-primary px-2 rounded">
+              Bargahi Partner
+            </span>
           </h1>
           <p className="text-xl text-slate-300 max-w-2xl mx-auto mb-8">
-            Join the network of trusted bus operators. Guaranteed payments, more students, zero hassle.
+            Join the network of trusted bus operators. Guaranteed payments, more
+            students, zero hassle.
           </p>
-          <Button 
-            size="lg" 
+          <Button
+            size="lg"
             className="bg-primary hover:bg-primary/90 text-white font-bold h-14 px-8"
-            onClick={() => document.getElementById('register-form')?.scrollIntoView({ behavior: 'smooth' })}
+            onClick={() =>
+              document
+                .getElementById("register-form")
+                ?.scrollIntoView({ behavior: "smooth" })
+            }
           >
             Register Your Bus
           </Button>
@@ -63,24 +71,26 @@ export default function BusOwners() {
       <section className="py-20 container px-4 md:px-6">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div>
-            <h2 className="text-3xl font-display font-bold text-slate-900 mb-6">Why Partner With Us?</h2>
+            <h2 className="text-3xl font-display font-bold text-slate-900 mb-6">
+              Why Partner With Us?
+            </h2>
             <div className="space-y-8">
               {[
                 {
                   icon: Wallet,
                   title: "Weekly Settlements",
-                  desc: "Get 90% of your earnings deposited directly to your bank account every week. We take only 10% commission."
+                  desc: "Get 90% of your earnings deposited directly to your bank account every week. We take only 10% commission.",
                 },
                 {
                   icon: Users,
                   title: "Consistent Ridership",
-                  desc: "Access thousands of students who prefer Bargahi buses for their daily commute."
+                  desc: "Access thousands of students who prefer Bargahi buses for their daily commute.",
                 },
                 {
                   icon: TrendingUp,
                   title: "Digital Branding",
-                  desc: "Get a free branding kit for your bus and digital tools to track your earnings in real-time."
-                }
+                  desc: "Get a free branding kit for your bus and digital tools to track your earnings in real-time.",
+                },
               ].map((item, idx) => (
                 <div key={idx} className="flex gap-4">
                   <div className="w-12 h-12 rounded-xl bg-white border shadow-sm flex items-center justify-center text-primary flex-shrink-0">
@@ -98,14 +108,18 @@ export default function BusOwners() {
           <div id="register-form" className="w-full">
             <Card className="shadow-2xl border-t-4 border-t-primary overflow-hidden">
               <CardHeader>
-                <CardTitle className="text-2xl font-bold text-center">Bus Malik Portal Signup</CardTitle>
-                <p className="text-center text-slate-500">Register through our official form</p>
+                <CardTitle className="text-2xl font-bold text-center">
+                  Bus Malik Portal Signup
+                </CardTitle>
+                <p className="text-center text-slate-500">
+                  Register through our official form
+                </p>
               </CardHeader>
               <CardContent className="p-0">
-                <iframe 
-                  src="https://www.figma.com/make/xD9aJ5IZXITKiAXEh6syCu/Signup-Form-UI-Design?t=nA7rOKgAlYke7x82-1" 
-                  width="100%" 
-                  height="600" 
+                <iframe
+                  src="https://mobile-fang-69326147.figma.site"
+                  width="100%"
+                  height="600"
                   style={{ border: "none" }}
                   title="Signup Form"
                 />
