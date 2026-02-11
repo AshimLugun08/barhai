@@ -107,7 +107,7 @@ export default function BusOwners() {
 
           <div id="register-form" className="w-full">
             <Card className="shadow-2xl border-t-4 border-t-primary overflow-hidden">
-              <CardHeader>
+              <CardHeader className="pb-4">
                 <CardTitle className="text-2xl font-bold text-center">
                   Bus Malik Portal Signup
                 </CardTitle>
@@ -115,14 +115,29 @@ export default function BusOwners() {
                   Register through our official form
                 </p>
               </CardHeader>
-              <CardContent className="p-0">
-                <iframe
-                  src="https://mobile-fang-69326147.figma.site"
-                  width="100%"
-                  height="600"
-                  style={{ border: "none" }}
-                  title="Signup Form"
-                />
+              <CardContent className="px-6 pb-6">
+                <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 mb-6">
+                  <h4 className="font-bold text-amber-900 mb-2 flex items-center gap-2">
+                    <CheckCircle className="w-4 h-4" /> Important: Keep these documents ready before signup
+                  </h4>
+                  <ul className="grid grid-cols-2 gap-2 text-sm text-amber-800">
+                    <li className="flex items-center gap-2">✓ Aadhaar Card</li>
+                    <li className="flex items-center gap-2">✓ Bus Permit</li>
+                    <li className="flex items-center gap-2">✓ Insurance</li>
+                    <li className="flex items-center gap-2">✓ Conductor Details</li>
+                    <li className="flex items-center gap-2">✓ Bus Details</li>
+                    <li className="flex items-center gap-2">✓ Bank Details</li>
+                  </ul>
+                </div>
+                <div className="p-0 border rounded-md overflow-hidden">
+                  <iframe
+                    src="https://mobile-fang-69326147.figma.site"
+                    width="100%"
+                    height="600"
+                    style={{ border: "none" }}
+                    title="Signup Form"
+                  />
+                </div>
               </CardContent>
             </Card>
           </div>
