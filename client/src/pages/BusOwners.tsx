@@ -45,7 +45,7 @@ export default function BusOwners() {
         <div className="container px-4 md:px-6 text-center relative z-10">
           <h1 className="text-4xl md:text-5xl font-display font-bold mb-6 text-white">
             Grow Your Business with{" "}
-            <span className="text-primary-foreground bg-primary px-2 rounded">
+            <span className="text-primary">
               Bargahi Partner
             </span>
           </h1>
