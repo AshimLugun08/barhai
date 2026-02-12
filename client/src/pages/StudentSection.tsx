@@ -7,15 +7,13 @@ export default function StudentSection() {
   return (
     <div className="min-h-screen bg-slate-50 pb-20">
       {/* Hero */}
-      <section className="bg-white py-20 border-b">
-        <div className="container px-4 md:px-6 text-center">
-          <h1 className="text-4xl md:text-5xl font-display font-bold text-slate-900 mb-6 leading-tight">
-            <span className="bg-primary text-white px-3 py-1 rounded-md inline-block mb-2 md:mb-0">
-              Student Travel
-            </span>{" "}
-            Made <span className="text-primary underline decoration-2 underline-offset-8">Simple</span>
+      <section className="bg-slate-900 text-white py-24 relative overflow-hidden">
+        <div className="absolute inset-0 bg-primary/10 pointer-events-none" />
+        <div className="container px-4 md:px-6 text-center relative z-10">
+          <h1 className="text-4xl md:text-5xl font-display font-bold mb-6 leading-tight text-white">
+            Student Travel Made <span className="text-primary underline decoration-4 underline-offset-8">Simple</span>
           </h1>
-          <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+          <p className="text-xl text-slate-300 max-w-2xl mx-auto">
             Say goodbye to daily cash hassles. Get your digital pass and travel smarter with Bargahi.
           </p>
         </div>
