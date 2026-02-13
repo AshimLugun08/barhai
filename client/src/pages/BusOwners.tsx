@@ -40,22 +40,20 @@ export default function BusOwners() {
   return (
     <div className="min-h-screen bg-slate-50">
       {/* Hero */}
-      <section className="bg-slate-900 text-white py-20 relative overflow-hidden">
+      <section className="bg-slate-900 text-white py-12 relative overflow-hidden">
         <div className="absolute inset-0 bg-primary/10 pointer-events-none" />
         <div className="container px-4 md:px-6 text-center relative z-10">
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-6 text-white">
+          <h1 className="text-3xl md:text-4xl font-display font-bold mb-4 text-white">
             Grow Your Business with{" "}
-            <span className="text-primary">
-              Bargahi Partner
-            </span>
+            <span className="text-primary">Bargahi Partner</span>
           </h1>
-          <p className="text-xl text-slate-300 max-w-2xl mx-auto mb-8">
+          <p className="text-lg text-slate-300 max-w-2xl mx-auto mb-6">
             Join the network of trusted bus operators. Guaranteed payments, more
             students, zero hassle.
           </p>
           <Button
-            size="lg"
-            className="bg-primary hover:bg-primary/90 text-white font-bold h-14 px-8"
+            size="sm"
+            className="bg-primary hover:bg-primary/90 text-white font-bold h-11 px-6"
             onClick={() =>
               document
                 .getElementById("register-form")
@@ -118,13 +116,16 @@ export default function BusOwners() {
               <CardContent className="px-6 pb-6">
                 <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 mb-6">
                   <h4 className="font-bold text-amber-900 mb-2 flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4" /> Important: Keep these documents ready before signup
+                    <CheckCircle className="w-4 h-4" /> Important: Keep these
+                    documents ready before signup
                   </h4>
                   <ul className="grid grid-cols-2 gap-2 text-sm text-amber-800">
                     <li className="flex items-center gap-2">✓ Aadhaar Card</li>
                     <li className="flex items-center gap-2">✓ Bus Permit</li>
                     <li className="flex items-center gap-2">✓ Insurance</li>
-                    <li className="flex items-center gap-2">✓ Conductor Details</li>
+                    <li className="flex items-center gap-2">
+                      ✓ Conductor Details
+                    </li>
                     <li className="flex items-center gap-2">✓ Bus Details</li>
                     <li className="flex items-center gap-2">✓ Bank Details</li>
                   </ul>
