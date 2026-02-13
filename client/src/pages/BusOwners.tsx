@@ -47,7 +47,7 @@ export default function BusOwners() {
             Grow Your Business with{" "}
             <span className="text-primary">Bargahi Partner</span>
           </h1>
-          <p className="text-lg text-slate-300 max-w-2xl mx-auto mb-8">
+          <p className="text-xl text-slate-300 max-w-2xl mx-auto mb-8">
             Join the network of trusted bus operators. Guaranteed payments, more
             students, zero hassle.
           </p>
