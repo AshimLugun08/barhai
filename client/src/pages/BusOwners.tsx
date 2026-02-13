@@ -134,7 +134,7 @@ export default function BusOwners() {
                   <iframe
                     src="https://mobile-fang-69326147.figma.site"
                     width="100%"
-                    height="800"
+                    height="600"
                     style={{ border: "none" }}
                     title="Signup Form"
                   />
