@@ -104,7 +104,7 @@ export default function BusOwners() {
               </div>
             </div>
 
-            <div id="register-form" className="lg:col-span-7 w-full">
+            <div id="register-form" className="lg:col-span-8 w-full max-w-4xl mx-auto">
               <Card className="shadow-2xl border-t-4 border-t-primary overflow-hidden">
                 <CardHeader className="pb-4 px-4 md:px-6 text-center">
                   <CardTitle className="text-2xl font-bold">
@@ -114,28 +114,46 @@ export default function BusOwners() {
                     Register through our official form
                   </p>
                 </CardHeader>
-                <CardContent className="px-3 md:px-6 pb-6">
-                  <div className="bg-amber-50 border border-amber-200 rounded-lg p-3 md:p-4 mb-6">
-                    <h4 className="font-bold text-amber-900 mb-2 flex items-center gap-2 text-sm md:text-base">
-                      <CheckCircle className="w-4 h-4 shrink-0" /> Important: Keep documents ready
+                <CardContent className="px-2 md:px-4 pb-6">
+                  <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 md:p-5 mb-6">
+                    <h4 className="font-bold text-amber-900 mb-3 flex items-center gap-2 text-base md:text-lg">
+                      <CheckCircle className="w-5 h-5 shrink-0" /> Important: Complete these 5 Steps
                     </h4>
-                    <ul className="grid grid-cols-2 gap-x-2 gap-y-1 text-xs md:text-sm text-amber-800">
-                      <li className="flex items-center gap-1.5">✓ Aadhaar Card</li>
-                      <li className="flex items-center gap-1.5">✓ Bus Permit</li>
-                      <li className="flex items-center gap-1.5">✓ Insurance</li>
-                      <li className="flex items-center gap-1.5">✓ Conductor</li>
-                      <li className="flex items-center gap-1.5">✓ Bus Details</li>
-                      <li className="flex items-center gap-1.5">✓ Bank Details</li>
-                    </ul>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3">
+                      <div className="flex items-start gap-2 text-amber-800">
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">1</span>
+                        <p className="text-sm"><strong>Aadhaar & Personal Details:</strong> Keep your Aadhaar number and basic info ready.</p>
+                      </div>
+                      <div className="flex items-start gap-2 text-amber-800">
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">2</span>
+                        <p className="text-sm"><strong>Bus & Permit Details:</strong> Bus registration number, Permit, and Insurance copies.</p>
+                      </div>
+                      <div className="flex items-start gap-2 text-amber-800">
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">3</span>
+                        <p className="text-sm"><strong>Bank Account Info:</strong> Bank account number and IFSC for weekly payments.</p>
+                      </div>
+                      <div className="flex items-start gap-2 text-amber-800">
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">4</span>
+                        <p className="text-sm"><strong>Conductor Details:</strong> Contact info and Aadhaar of the bus conductor.</p>
+                      </div>
+                      <div className="flex items-start gap-2 text-amber-800">
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">5</span>
+                        <p className="text-sm"><strong>Route Information:</strong> Details of the routes your bus operates on.</p>
+                      </div>
+                    </div>
                   </div>
-                  <div className="p-0 border rounded-md overflow-hidden bg-white">
-                    <iframe
-                      src="https://mobile-fang-69326147.figma.site"
-                      width="100%"
-                      className="h-[600px] md:h-[750px] lg:h-[850px]"
-                      style={{ border: "none" }}
-                      title="Signup Form"
-                    />
+                  <div className="p-0 border rounded-md overflow-hidden bg-white relative">
+                    {/* Container for responsive iframe scaling */}
+                    <div className="w-full h-[700px] md:h-[900px] lg:h-[1000px] overflow-auto">
+                      <iframe
+                        src="https://mobile-fang-69326147.figma.site"
+                        width="100%"
+                        height="100%"
+                        className="min-w-full"
+                        style={{ border: "none" }}
+                        title="Signup Form"
+                      />
+                    </div>
                   </div>
                 </CardContent>
               </Card>
