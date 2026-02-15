@@ -69,7 +69,7 @@ export default function BusOwners() {
 
       {/* Benefits */}
       <section className="py-20 container px-4 md:px-6">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid lg:grid-cols-1 gap-16 items-center">
           <div>
             <h2 className="text-3xl font-display font-bold text-slate-900 mb-6">
               Why Partner With Us?
