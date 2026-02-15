@@ -116,18 +116,10 @@ export default function BusOwners() {
                 </p>
               </CardHeader>
               <CardContent className="px-6 pb-6">
-                <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 mb-6">
-                  <h4 className="font-bold text-amber-900 mb-2 flex items-center gap-2">
-                    <CheckCircle className="w-4 h-4" /> Important: Keep these documents ready before signup
-                  </h4>
-                  <ul className="grid grid-cols-2 gap-2 text-sm text-amber-800">
-                    <li className="flex items-center gap-2">✓ Aadhaar Card</li>
-                    <li className="flex items-center gap-2">✓ Bus Permit</li>
-                    <li className="flex items-center gap-2">✓ Insurance</li>
-                    <li className="flex items-center gap-2">✓ Conductor Details</li>
-                    <li className="flex items-center gap-2">✓ Bus Details</li>
-                    <li className="flex items-center gap-2">✓ Bank Details</li>
-                  </ul>
+                <div className="mb-6 p-4 rounded-lg bg-slate-900 border border-slate-800">
+                  <p className="text-center font-bold text-sm md:text-base animate-multicolor-blink">
+                    Important: Keep these documents ready before signup: Aadhaar Card, Bus Permit, Insurance, Conductor Details, Bus Details, Bank Details.
+                  </p>
                 </div>
                 <div className="p-0 border rounded-md overflow-hidden">
                   <iframe
