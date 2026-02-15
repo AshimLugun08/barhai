@@ -104,7 +104,7 @@ export default function BusOwners() {
               </div>
             </div>
 
-            <div id="register-form" className="lg:col-span-8 w-full max-w-4xl mx-auto">
+            <div id="register-form" className="lg:col-span-7 w-full">
               <Card className="shadow-2xl border-t-4 border-t-primary overflow-hidden">
                 <CardHeader className="pb-4 px-4 md:px-6 text-center">
                   <CardTitle className="text-2xl font-bold">
@@ -117,28 +117,49 @@ export default function BusOwners() {
                 <CardContent className="px-2 md:px-4 pb-6">
                   <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 md:p-5 mb-6">
                     <h4 className="font-bold text-amber-900 mb-3 flex items-center gap-2 text-base md:text-lg">
-                      <CheckCircle className="w-5 h-5 shrink-0" /> Important: Complete these 5 Steps
+                      <CheckCircle className="w-5 h-5 shrink-0" /> Important:
+                      Complete these 5 Steps
                     </h4>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3">
                       <div className="flex items-start gap-2 text-amber-800">
-                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">1</span>
-                        <p className="text-sm"><strong>Aadhaar & Personal Details:</strong> Keep your Aadhaar number and basic info ready.</p>
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">
+                          1
+                        </span>
+                        <p className="text-sm">
+                          <strong>Aadhaar & Personal Details:</strong>
+                        </p>
                       </div>
                       <div className="flex items-start gap-2 text-amber-800">
-                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">2</span>
-                        <p className="text-sm"><strong>Bus & Permit Details:</strong> Bus registration number, Permit, and Insurance copies.</p>
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">
+                          2
+                        </span>
+                        <p className="text-sm">
+                          <strong>Bus & Permit Details:</strong>{" "}
+                        </p>
                       </div>
                       <div className="flex items-start gap-2 text-amber-800">
-                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">3</span>
-                        <p className="text-sm"><strong>Bank Account Info:</strong> Bank account number and IFSC for weekly payments.</p>
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">
+                          3
+                        </span>
+                        <p className="text-sm">
+                          <strong>Bank Account Info:</strong>{" "}
+                        </p>
                       </div>
                       <div className="flex items-start gap-2 text-amber-800">
-                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">4</span>
-                        <p className="text-sm"><strong>Conductor Details:</strong> Contact info and Aadhaar of the bus conductor.</p>
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">
+                          4
+                        </span>
+                        <p className="text-sm">
+                          <strong>Conductor Details:</strong>{" "}
+                        </p>
                       </div>
                       <div className="flex items-start gap-2 text-amber-800">
-                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">5</span>
-                        <p className="text-sm"><strong>Route Information:</strong> Details of the routes your bus operates on.</p>
+                        <span className="font-bold bg-amber-200 w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">
+                          5
+                        </span>
+                        <p className="text-sm">
+                          <strong>Route Information:</strong>{" "}
+                        </p>
                       </div>
                     </div>
                   </div>
