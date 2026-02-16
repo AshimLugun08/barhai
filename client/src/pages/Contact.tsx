@@ -39,9 +39,12 @@ export default function Contact() {
     <div className="min-h-screen bg-slate-50 py-12">
       <div className="container px-4 md:px-6">
         <div className="text-center mb-12">
-          <h1 className="text-4xl font-display font-bold mb-4 text-slate-900">Get in Touch</h1>
+          <h1 className="text-4xl font-display font-bold mb-4 text-slate-900">
+            Get in Touch
+          </h1>
           <p className="text-slate-600 max-w-2xl mx-auto">
-            Have questions about the student pass or bus registration? We're here to help.
+            Have questions about the student pass or bus registration? We're
+            here to help.
           </p>
         </div>
 
@@ -55,8 +58,13 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-bold mb-1">Email Support</h3>
-                  <p className="text-slate-500 text-sm mb-2">Typically replies within 2 hours</p>
-                  <a href="mailto:support@bargahi.com" className="text-primary hover:underline font-medium">
+                  <p className="text-slate-500 text-sm mb-2">
+                    Typically replies within 2 hours
+                  </p>
+                  <a
+                    href="mailto:support@bargahi.com"
+                    className="text-primary hover:underline font-medium"
+                  >
                     support@bargahi.com
                   </a>
                 </div>
@@ -70,10 +78,12 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-bold mb-1">WhatsApp Support</h3>
-                  <p className="text-slate-500 text-sm mb-2">Instant chat support</p>
-                  <a 
-                    href="https://wa.me/917459836736" 
-                    target="_blank" 
+                  <p className="text-slate-500 text-sm mb-2">
+                    Instant chat support
+                  </p>
+                  <a
+                    href="https://wa.me/917459836736"
+                    target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center text-green-600 hover:text-green-700 font-bold"
                   >
@@ -91,8 +101,9 @@ export default function Contact() {
                 <div>
                   <h3 className="font-bold mb-1">Office</h3>
                   <p className="text-slate-600 text-sm">
-                    123 Tech Park, Innovation Road<br />
-                    New Delhi, India 110001
+                    Satna
+                    <br />
+                    Madhya Pradesh, India 485001
                   </p>
                 </div>
               </CardContent>
@@ -107,7 +118,10 @@ export default function Contact() {
               </CardHeader>
               <CardContent>
                 <Form {...form}>
-                  <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                  <form
+                    onSubmit={form.handleSubmit(onSubmit)}
+                    className="space-y-6"
+                  >
                     <div className="grid md:grid-cols-2 gap-6">
                       <FormField
                         control={form.control}
@@ -129,7 +143,10 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel>Email Address</FormLabel>
                             <FormControl>
-                              <Input placeholder="john@example.com" {...field} />
+                              <Input
+                                placeholder="john@example.com"
+                                {...field}
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -143,17 +160,21 @@ export default function Contact() {
                         <FormItem>
                           <FormLabel>Message</FormLabel>
                           <FormControl>
-                            <Textarea 
-                              placeholder="How can we help you?" 
-                              className="min-h-[150px]" 
-                              {...field} 
+                            <Textarea
+                              placeholder="How can we help you?"
+                              className="min-h-[150px]"
+                              {...field}
                             />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
                       )}
                     />
-                    <Button type="submit" className="w-full bg-primary hover:bg-primary/90 font-bold" disabled={isPending}>
+                    <Button
+                      type="submit"
+                      className="w-full bg-primary hover:bg-primary/90 font-bold"
+                      disabled={isPending}
+                    >
                       {isPending ? "Sending..." : "Send Message"}
                     </Button>
                   </form>
