@@ -10,13 +10,12 @@ export default function StudentSection() {
       <section className="bg-slate-900 text-white py-20 relative overflow-hidden">
         <div className="container px-4 md:px-6 text-center">
           <h1 className="text-4xl md:text-5xl font-display font-bold mb-6 text-white">
-           <span className="text-primary border border-primary/20 px-4 py-2 rounded-xl inline-block mb-2 md:mb-0 shadow-sm">
+            <span className="text-primary px-2 inline-block">
               Student Travel
             </span>{" "}
             Made{" "}
             <span className="text-primary relative inline-block">
               Simple
-              <span className="absolute bottom-0 left-0 w-full h-1 bg-primary/20 rounded-full -z-10"></span>
             </span>
           </h1>
           <p className="text-xl text-slate-600 text-white max-w-2xl mx-auto">

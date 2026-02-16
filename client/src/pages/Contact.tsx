@@ -128,9 +128,9 @@ export default function Contact() {
                         name="name"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Your Name</FormLabel>
+                            <FormLabel>Your Name <span className="text-destructive">*</span></FormLabel>
                             <FormControl>
-                              <Input placeholder="John Doe" {...field} />
+                              <Input placeholder="John Doe" {...field} required />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -141,11 +141,13 @@ export default function Contact() {
                         name="email"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Email Address</FormLabel>
+                            <FormLabel>Email Address <span className="text-destructive">*</span></FormLabel>
                             <FormControl>
                               <Input
                                 placeholder="john@example.com"
+                                type="email"
                                 {...field}
+                                required
                               />
                             </FormControl>
                             <FormMessage />
@@ -158,12 +160,13 @@ export default function Contact() {
                       name="message"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Message</FormLabel>
+                          <FormLabel>Message <span className="text-destructive">*</span></FormLabel>
                           <FormControl>
                             <Textarea
                               placeholder="How can we help you?"
                               className="min-h-[150px]"
                               {...field}
+                              required
                             />
                           </FormControl>
                           <FormMessage />
