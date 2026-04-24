@@ -9,6 +9,7 @@ import Home from "@/pages/Home";
 import StudentSection from "@/pages/StudentSection";
 import BusOwners from "@/pages/BusOwners";
 import Login from "@/pages/Login";
+import AdminLogin from "@/pages/AdminLogin";
 import Contact from "@/pages/Contact";
 import About from "@/pages/About";
 import FAQ from "@/pages/FAQ";
@@ -24,12 +25,14 @@ function Router() {
     <div className="flex flex-col min-h-screen">
       <ScrollToTop />
       <Header />
-      <main className="flex-grow">
+      {/* offset for fixed header/footer */}
+      <main className="flex-grow pt-16 pb-32">
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/students" component={StudentSection} />
           <Route path="/owners" component={BusOwners} />
           <Route path="/login" component={Login} />
+          <Route path="/admin-login" component={AdminLogin} />
           <Route path="/contact" component={Contact} />
           <Route path="/about" component={About} />
           <Route path="/faq" component={FAQ} />

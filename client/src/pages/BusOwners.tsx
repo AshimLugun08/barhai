@@ -17,6 +17,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { TrendingUp, Users, Wallet, CheckCircle } from "lucide-react";
+import { SignupForm } from "./SignupForm";
 
 export default function BusOwners() {
   const { mutate, isPending } = useCreateBusRegistration();
@@ -118,17 +119,11 @@ export default function BusOwners() {
               <CardContent className="px-6 pb-6">
                 <div className="mb-6 p-4 rounded-lg bg-slate-900 border border-slate-800">
                   <p className="text-center font-bold text-sm md:text-base animate-multicolor-blink">
-                    Important: Keep these documents ready before signup: Aadhaar Card, Bus Permit, Insurance, Conductor Details, Bus Details, Bank Details.
+                    Important,Keep these documents ready before signup:- Aadhaar Card, Bus Permit, Insurance, Conductor Details, Bus Details, Bank Details.
                   </p>
                 </div>
                 <div className="p-0 border rounded-md overflow-hidden">
-                  <iframe
-                    src="https://mobile-fang-69326147.figma.site"
-                    width="100%"
-                    height="800"
-                    style={{ border: "none" }}
-                    title="Signup Form"
-                  />
+                  <SignupForm />
                 </div>
               </CardContent>
             </Card>

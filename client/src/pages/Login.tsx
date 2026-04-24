@@ -1,4 +1,3 @@
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -17,14 +16,15 @@ export default function Login() {
   const [ownerOtp, setOwnerOtp] = useState("");
   const [showOtp, setShowOtp] = useState(false);
 
+  const isMobileValid = /^\d{10}$/.test(ownerPhone);
+
   // State for Admin Login
-  const [adminEmail, setAdminEmail] = useState("");
-  const [adminPass, setAdminPass] = useState("");
 
   const handleOwnerLogin = (e: React.FormEvent) => {
     e.preventDefault();
     if (!showOtp) {
-      // Simulate sending OTP
+      // require a valid 10-digit mobile before sending OTP
+      if (!isMobileValid) return;
       setShowOtp(true);
       return;
     }
@@ -36,13 +36,6 @@ export default function Login() {
     );
   };
 
-  const handleAdminLogin = (e: React.FormEvent) => {
-    e.preventDefault();
-    login(
-      { username: adminEmail, password: adminPass, type: "admin" },
-      { onSuccess: () => setLocation("/admin") }
-    );
-  };
 
   return (
     <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center bg-slate-50 p-4">
@@ -52,37 +45,35 @@ export default function Login() {
           <p className="text-slate-600">Login to access your dashboard</p>
         </div>
 
-        <Tabs defaultValue="owner" className="w-full">
-          <TabsList className="grid w-full grid-cols-2 mb-4">
-            <TabsTrigger value="owner" className="flex items-center gap-2">
-              <Bus className="w-4 h-4" /> Bus Owner
-            </TabsTrigger>
-            <TabsTrigger value="admin" className="flex items-center gap-2">
-              <Shield className="w-4 h-4" /> Admin
-            </TabsTrigger>
-          </TabsList>
-
-          <TabsContent value="owner">
-            <Card className="border-t-4 border-t-primary shadow-lg">
-              <CardHeader>
-                <CardTitle>Bus Owner Portal</CardTitle>
-                <CardDescription>Login with your mobile number</CardDescription>
-              </CardHeader>
-              <CardContent>
+        <div className="flex justify-center">
+          <Card className="border-t-4 border-t-primary shadow-lg w-full max-w-md">
+            <CardHeader>
+              <CardTitle>Bus Owner Portal</CardTitle>
+              <CardDescription>Login with your mobile number</CardDescription>
+            </CardHeader>
+            <CardContent>
                 <form onSubmit={handleOwnerLogin} className="space-y-4">
                   <div className="space-y-2">
                     <Label htmlFor="phone">Mobile Number</Label>
                     <div className="relative">
                       <Phone className="absolute left-3 top-3 h-4 w-4 text-slate-400" />
-                      <Input 
-                        id="phone" 
-                        placeholder="Enter 10 digit number" 
-                        className="pl-9" 
+                      <Input
+                        id="phone"
+                        type="tel"
+                        placeholder="Enter 10 digit number"
+                        className="pl-9"
                         value={ownerPhone}
-                        onChange={(e) => setOwnerPhone(e.target.value)}
+                        onChange={(e) => setOwnerPhone(e.target.value.replace(/\D/g, '').slice(0, 10))}
+                        inputMode="numeric"
+                        maxLength={10}
+                        title="Enter exactly 10 digits"
+                        aria-invalid={!isMobileValid && ownerPhone.length > 0}
                         disabled={showOtp}
                         required
                       />
+                      {ownerPhone.length > 0 && !isMobileValid && (
+                        <p className="text-xs text-red-600 mt-1" role="alert">Please enter a valid 10-digit mobile number</p>
+                      )}
                     </div>
                   </div>
                   
@@ -100,55 +91,30 @@ export default function Login() {
                     </div>
                   )}
 
-                  <Button type="submit" className="w-full bg-primary hover:bg-primary/90" disabled={isPending}>
+                  <Button type="submit" className="w-full bg-primary hover:bg-primary/90" disabled={isPending || (!showOtp && !isMobileValid)}>
                     {isPending ? "Verifying..." : showOtp ? "Verify & Login" : "Send OTP"}
                   </Button>
                 </form>
-              </CardContent>
-            </Card>
-          </TabsContent>
-
-          <TabsContent value="admin">
-            <Card className="border-t-4 border-t-slate-800 shadow-lg">
-              <CardHeader>
-                <CardTitle>Admin Access</CardTitle>
-                <CardDescription>Secure login for staff only</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <form onSubmit={handleAdminLogin} className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="email">Email Address</Label>
-                    <Input 
-                      id="email" 
-                      type="email" 
-                      placeholder="admin@bargahi.com" 
-                      value={adminEmail}
-                      onChange={(e) => setAdminEmail(e.target.value)}
-                      required
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="password">Password</Label>
-                    <div className="relative">
-                      <KeyRound className="absolute left-3 top-3 h-4 w-4 text-slate-400" />
-                      <Input 
-                        id="password" 
-                        type="password" 
-                        className="pl-9" 
-                        value={adminPass}
-                        onChange={(e) => setAdminPass(e.target.value)}
-                        required
-                      />
-                    </div>
-                  </div>
-                  <Button type="submit" className="w-full bg-slate-900 text-white hover:bg-slate-800" disabled={isPending}>
-                    {isPending ? "Authenticating..." : "Login to Dashboard"}
-                  </Button>
-                </form>
-              </CardContent>
-            </Card>
-          </TabsContent>
-        </Tabs>
+                <p className="text-center text-sm text-slate-500 mt-4">
+                  New here?{' '}
+                  <button
+                    onClick={() => {
+                      setLocation("/owners");
+                      // wait for navigation then scroll
+                      setTimeout(() => {
+                        document
+                          .getElementById("register-form")
+                          ?.scrollIntoView({ behavior: "smooth" });
+                      }, 100);
+                    }}
+                    className="text-primary font-medium hover:underline"
+                  >
+                    Create an account
+                  </button>
+                </p>
+            </CardContent>
+          </Card>
+        </div>
       </div>
     </div>
   );

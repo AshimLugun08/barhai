@@ -105,15 +105,18 @@ export default function StudentSection() {
                 </ul>
 
                 <Button className="w-full h-12 text-lg font-bold shadow-lg shadow-primary/20 bg-primary hover:bg-primary/90">
-                  Download App to Buy
+                 <a href="https://www.bargahi.com" target="_blank" rel="noopener noreferrer">
+                    Download App to Buy
+                  </a>
                 </Button>
 
                 <div className="mt-4 flex justify-center">
+                 <a href="https://www.bargahi.com" target="_blank" rel="noopener noreferrer">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
                     alt="Get it on Google Play"
                     className="h-10 cursor-pointer hover:opacity-80 transition-opacity"
-                  />
+                  /></a>
                 </div>
               </CardContent>
             </Card>
@@ -151,15 +154,18 @@ export default function StudentSection() {
                 </ul>
 
                 <Button className="w-full h-12 text-lg font-bold shadow-lg shadow-primary/20 bg-primary hover:bg-primary/90">
-                  Download App to Buy
+                 <a href="https://www.bargahi.com" target="_blank" rel="noopener noreferrer">
+                    Download App to Buy
+                  </a>
                 </Button>
 
                 <div className="mt-4 flex justify-center">
+                 <a href="https://www.bargahi.com" target="_blank" rel="noopener noreferrer">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
                     alt="Get it on Google Play"
                     className="h-10 cursor-pointer hover:opacity-80 transition-opacity"
-                  />
+                  /></a>
                 </div>
               </CardContent>
             </Card>

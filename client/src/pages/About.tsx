@@ -22,7 +22,7 @@ export default function About() {
       <div className="container px-4 md:px-6 py-20">
         <div className="grid md:grid-cols-2 gap-12">
           <div>
-            <h2 className="text-3xl font-display font-bold mb-6 text-primary">The Story</h2>
+            <h2 className="text-3xl font-display font-bold mb-6 text-primary">The Bargahi Story</h2>
             <div className="prose text-slate-600 leading-relaxed">
               <p className="mb-4">
                 Bargahi was born from a simple observation: students struggle with daily commutes. Expensive fares, 
@@ -36,6 +36,9 @@ export default function About() {
                 Today, Bargahi is more than just a ticketing app. It's a community of trust that ensures every student 
                 gets to their education safely and affordably.
               </p>
+            <p>
+"Bargahi is not just an app it's a discipline system. I have prepared it from the start for students, bus owners and conductors, who want order, trust and daily reliability. Every facility is designed for ground reality not for theory.
+ <strong>Bhakti Singh Bargahi, Founder of BARGAHI</strong></p>
             </div>
           </div>
           <div className="relative">

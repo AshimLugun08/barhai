@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Facebook, Instagram, Twitter, MessageCircle, Linkedin } from "lucide-react";
-import logo from "@assets/trbg_1769949059326.png";
+import logo from "@assets/logo.png";
 
 export function Footer() {
   return (
@@ -26,6 +26,7 @@ export function Footer() {
               <li><Link href="/students" className="hover:text-white transition-colors">Student Pass</Link></li>
               <li><Link href="/owners" className="hover:text-white transition-colors">Bus Owners</Link></li>
               <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
+              <li><Link href="/admin-login" className="hover:text-white transition-colors">Admin Login</Link></li>
             </ul>
           </div>
 
@@ -67,7 +68,7 @@ export function Footer() {
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-slate-500 text-sm">
-            © {new Date().getFullYear()} Bargahi. All rights reserved.
+            © {new Date().getFullYear()} Bargahi Services Pvt. Ltd. All rights reserved.
           </p>
           <p className="font-display font-bold text-slate-300 tracking-wider text-sm">
             BARGAHI – NEXT STEP TOGETHER
